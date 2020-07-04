@@ -1,3 +1,4 @@
 ### **Resources**
 Resources are the basic building blocks of more complicated components, these are typically found in the world via mining, killing monsters ore sometimes just looking in the right place.
+
 ![](https://gamepedia.cursecdn.com/minecraft_gamepedia/thumb/d/d3/Gunpowder_JE1_BE1.png/64px-Gunpowder_JE1_BE1.png?version=bc16ca808f54936766e4c0b9584f4273) [Netherite Dust](https://github.com/dniym/MegaSlime/NetheriteDust)
