@@ -6,5 +6,5 @@ Conductive Netherite can only be obtained by combining Netherite Dust, Silicon a
 
 ## Usage
 
-Conductive Netherite Dust combined with several other components in the Advanced Crafting Table to create a Netherite Superconductor.
+Conductive Netherite Dust combined with several other components in the Advanced Crafting Table to create a [Netherite Superconductor](https://github.com/dniym/MegaSlime/wiki/NetheriteSuperconductor)
 
