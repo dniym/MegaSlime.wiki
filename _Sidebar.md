@@ -1,3 +1,7 @@
 ## **_Navigation_**
 
-HOME
+[Machines](https://github.com/dniym/MegaSlime/machines)
+
+[Components](https://github.com/dniym/MegaSlime/components)
+
+[Resources](https://github.com/dniym/MegaSlime/resources)
